@@ -7,6 +7,9 @@ Presented by Origins Gallery × Accra Art District. Opened 29 November 2026, Acc
 - `index.html`: the whole site (Home, About, Journey, Artists, Artworks, Contact). Artist and artwork content lives in the `ARTISTS` and `WORKS` lists in the script at the bottom.
 - `img/art/`: artwork photographs
 - `img/artists/`: artist portraits
-- `img/brand/`: poster image and partner logos
+- `img/brand/`: partner logo
+- `fonts/`: self-hosted Poppins and Figtree (SIL Open Font License)
+
+Artworks are ordered by the five-stage exhibition journey (the `s` field on each work).
 
 It is a static site with no build step: open `index.html` or host the folder on GitHub Pages, Netlify or Vercel.

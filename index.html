@@ -1,191 +1,216 @@
 <title>A-WOOO Exhibition</title>
-<meta name="description" content="A-WOOO: A World of Our Own. A group exhibition by Eunice Naa Palm, Theodora Norkai Tetteh and Mary-Amma Blankson. Presented by Origins Gallery × Accra Art District.">
+<meta name="description" content="A-WOOO: A World of Our Own. A group exhibition by Eunice Naa Palm, Theodora Norkai Tetteh and Mary-Amma Blankson at Accra Art District. Presented by Origins Gallery and Accra Art District.">
 <meta name="claude:viewport-fit-sides" content="cover">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Inter:wght@400;500;600&family=Cormorant+Garamond:wght@500&display=swap" rel="stylesheet">
 <style>
-/* VOICE occasion: an art exhibition, warm and confident, the gallery wall does the talking
-   IDEA the poster itself: the red wall with three shadows becomes the site's front door, then white gallery walls for the work
-   PICTURE the poster photograph of three silhouettes on a red wall, full height beside the yellow title
-   COLOUR poster red #e10504, title yellow #ffe100, white gallery ground, near-black warm ink
-   TYPE Poppins (the poster's lettering) for display, Inter for reading
-   LAYOUT laptop: red hero, title left and silhouettes right; phone: title in the empty red sky above the silhouettes */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#140807);--ink:light-dark(#1c0c0a,#f5ece8);--soft:light-dark(#6b5a56,#bba9a4);--line:light-dark(#eadfdb,#3a2421);--wall:light-dark(#f6f2ef,#1f0f0d);--red:#e10504;--redd:#a80302;--yel:#ffe100;--link:light-dark(#b80403,#ff8a7a)}
+/* VOICE occasion: an exhibition welcome, warm and quiet, the paintings lead
+   IDEA the gallery itself: a lit linen wall on a wooden floor, works hung on one centre line at true relative size
+   PICTURE the hero wall: seven works from the show hung to scale under warm 3000K light
+   COLOUR linen ground, earth-brown ink, ochre accent, dark earth bands for grounding; no colour competes with the paintings
+   TYPE Poppins light (the poster's lettering) for display, Figtree for reading, both self-hosted
+   LAYOUT laptop: welcome across the top, the wall full width beneath; phone: welcome, then the wall scaled to fit */
+@font-face{font-family:Poppins;font-weight:300;font-display:swap;src:url(fonts/poppins-latin-300-normal.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:400;font-display:swap;src:url(fonts/poppins-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Poppins;font-weight:500;font-display:swap;src:url(fonts/poppins-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-weight:400;font-display:swap;src:url(fonts/figtree-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-weight:500;font-display:swap;src:url(fonts/figtree-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-weight:600;font-display:swap;src:url(fonts/figtree-latin-600-normal.woff2) format("woff2")}
+:root{color-scheme:light dark;--bg:light-dark(#f4eee6,#221a14);--surf:light-dark(#fbf8f3,#2b221b);--ink:light-dark(#2b2119,#f1e8dc);--soft:light-dark(#6b5b4e,#b9a796);--line:light-dark(#e3d8ca,#3d3128);--ochre:light-dark(#8a5a12,#e0b25c);--glow:light-dark(#fffaf0,#3a2e24);--earth:#2b2119;--earthink:#f1e8dc;--sand:#e8c779}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Poppins,system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0;font-weight:500}
-h2{font-size:clamp(32px,4.4vw,52px)}
-h3{font-size:22px;font-weight:500}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Poppins,system-ui,sans-serif;line-height:1.1;letter-spacing:-.02em;margin:0;font-weight:400}
+h2{font-size:clamp(30px,4vw,48px);font-weight:300}
+h3{font-size:22px}
 p{margin:0 0 1em;max-width:66ch}
-a{color:var(--link)}
+a{color:var(--ochre);text-underline-offset:3px}
 img{display:block;max-width:100%}
-.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.in{max-width:1240px;margin:0 auto}
-.lead{font-size:clamp(18px,1.8vw,21px);line-height:1.5;color:var(--ink)}
+.skip{position:absolute;left:-999px;top:8px;background:var(--ink);color:var(--bg);padding:10px 16px;z-index:60}
+.skip:focus{left:16px}
+.band{padding-block:clamp(44px,6vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1200px;margin:0 auto}
+.lead{font-size:clamp(19px,1.9vw,22px);line-height:1.55}
 .muted{color:var(--soft)}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;font:500 15px Poppins,sans-serif;text-decoration:none;border:1.5px solid currentColor;color:var(--ink);background:none;cursor:pointer}
-.btn.fill{background:var(--yel);border-color:var(--yel);color:#1c0c0a}
-.btn:hover{transform:translateY(-1px)}
-.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 24px;border-radius:999px;font:500 15px Poppins,sans-serif;text-decoration:none;border:1.5px solid var(--ink);color:var(--ink);background:none;cursor:pointer}
+.btn.fill{background:var(--ink);color:var(--bg)}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.fill:hover{background:var(--ochre);border-color:var(--ochre);color:var(--bg)}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--ochre);outline-offset:3px}
+.earth{background:var(--earth);color:var(--earthink)}
+.earth a{color:var(--sand)}
+.earth .muted{color:#c9b8a6}
+.earth .btn{border-color:var(--earthink);color:var(--earthink)}
+.earth .btn:hover{background:var(--earthink);color:var(--earth)}
 
 /* header */
-body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--red);z-index:30}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--red);color:#fff;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.bar{max-width:1240px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
-.logo{font:500 24px Poppins,sans-serif;color:var(--yel);text-decoration:none;letter-spacing:-.01em;white-space:nowrap}
-.logo small{font-size:13px;color:#fff;font-weight:400;margin-left:10px;letter-spacing:0}
-nav ul{list-style:none;margin:0;padding:0;display:flex;gap:4px}
-nav a{display:block;padding:8px 12px;border-radius:999px;color:#fff;text-decoration:none;font:500 15px Poppins,sans-serif}
-nav a:hover{background:rgba(0,0,0,.16)}
-nav a[aria-current=page]{background:var(--yel);color:#1c0c0a}
-.menu{display:none;background:none;border:1.5px solid #fff;color:#fff;border-radius:999px;height:40px;padding:0 16px;font:500 14px Poppins,sans-serif}
-@media(max-width:860px){.menu{display:block}nav{display:none;position:absolute;left:0;right:0;top:64px;background:var(--red);padding:8px max(5vw,16px) 20px}nav.open{display:block}nav ul{flex-direction:column}nav a{font-size:18px;padding:12px 14px}.logo small{display:none}}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:color-mix(in srgb,var(--bg) 94%,transparent);border-bottom:1px solid var(--line);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.bar{max-width:1200px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px}
+.logo{font:400 22px Poppins,sans-serif;color:var(--ink);text-decoration:none;white-space:nowrap}
+.logo span{font-weight:300;font-size:14px;color:var(--soft);margin-left:10px}
+nav ul{list-style:none;margin:0;padding:0;display:flex;gap:2px}
+nav a{display:block;padding:8px 12px;border-radius:999px;color:var(--ink);text-decoration:none;font:400 15px Poppins,sans-serif}
+nav a:hover{background:var(--line)}
+nav a[aria-current=page]{background:var(--ink);color:var(--bg)}
+.menu{display:none;background:none;border:1.5px solid var(--ink);color:var(--ink);border-radius:999px;height:42px;padding:0 18px;font:500 14px Poppins,sans-serif}
+@media(max-width:900px){.menu{display:block}nav{display:none;position:absolute;left:0;right:0;top:64px;background:var(--bg);border-bottom:1px solid var(--line);padding:8px max(5vw,16px) 20px}nav.open{display:block}nav ul{flex-direction:column}nav a{font-size:18px;padding:12px 14px}.logo span{display:none}}
 
-/* hero */
-.hero{position:relative;background:var(--red);color:#fff;overflow:hidden}
-.heropic{position:absolute;top:0;bottom:0;right:0;aspect-ratio:1055/1490;background:url(img/brand/poster-bg.jpg) center bottom/cover no-repeat;-webkit-mask-image:linear-gradient(90deg,transparent,#000 28%);mask-image:linear-gradient(90deg,transparent,#000 28%)}
-.hero .in{position:relative}
-.hero .in{min-height:min(calc(100svh - 64px),820px);display:grid;align-content:center;padding-block:56px}
-.hero h1{font-size:clamp(72px,10.5vw,150px);white-space:nowrap;color:var(--yel);font-weight:400;letter-spacing:-.03em;line-height:.95}
-.hero .sub{font:400 clamp(24px,3vw,38px)/1.2 Poppins,sans-serif;margin:10px 0 6px}
-.hero .who{font:300 18px/1.5 Poppins,sans-serif;margin:18px 0 28px}
-.hero .who b{font-weight:500;display:block;font-size:clamp(19px,2vw,23px)}
-.facts{display:flex;flex-wrap:wrap;gap:12px 28px;font:400 16px/1.35 Poppins,sans-serif;margin-bottom:32px}
-.facts div{border-left:2px solid var(--yel);padding-left:12px}
-.facts span{display:block;color:var(--yel);font-size:13px}
-.hero .copy{max-width:min(680px,56%)}
-.hero .btn{color:#fff}
-@media(max-width:860px){.heropic{top:auto;left:0;width:100%;-webkit-mask-image:linear-gradient(180deg,transparent,#000 30%);mask-image:linear-gradient(180deg,transparent,#000 30%)}.hero .copy{max-width:none}.hero .in{min-height:0;padding-block:40px min(125vw,760px);align-content:start}}
-
-/* intro */
-.intro{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:start}
-.intro h2{font-size:clamp(34px,4.6vw,58px)}
-.persp{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px;margin-top:36px;background:var(--line);border:2px solid var(--line)}
-.persp div{background:var(--bg);padding:20px 18px}
-.persp b{display:block;font:500 20px Poppins,sans-serif;margin-bottom:4px}
-.persp span{font-size:14px;color:var(--soft)}
-@media(max-width:760px){.intro{grid-template-columns:1fr}.persp{grid-template-columns:1fr}}
+/* hero: welcome + gallery wall */
+.hero{padding-bottom:0}
+.welcome{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,80px);align-items:end}
+.welcome h1{font-size:clamp(64px,10vw,132px);font-weight:300;letter-spacing:-.035em;line-height:.95;white-space:nowrap}
+.welcome .sub{font:300 clamp(22px,2.6vw,32px)/1.2 Poppins,sans-serif;margin-top:12px}
+.welcome .hello{font:400 clamp(19px,1.9vw,22px)/1.5 Poppins,sans-serif;margin-bottom:14px}
+.visit{display:grid;grid-template-columns:repeat(3,max-content);gap:6px 32px;margin:20px 0 24px;font-size:16px}
+.visit dt{font-size:14px;color:var(--soft)}
+.visit dd{margin:0;font-weight:500}
+.gwall{margin-top:clamp(32px,4vw,56px);margin-left:calc(-1*max(5vw,16px));margin-right:calc(-1*max(5vw,16px));background:radial-gradient(ellipse 70% 90% at 50% 0,var(--glow),transparent 70%),linear-gradient(var(--bg),color-mix(in srgb,var(--bg) 88%,#8a6a4a));padding:clamp(40px,6vw,80px) max(5vw,16px) 0}
+.hang{max-width:1200px;margin:0 auto;display:flex;align-items:center;gap:2.6%;padding-bottom:clamp(36px,5vw,64px)}
+.hang a{display:block;flex-basis:0;flex-shrink:1}
+.hang img{width:100%;height:100%;object-fit:cover;box-shadow:0 1px 2px rgba(43,33,25,.3),6px 10px 18px rgba(43,33,25,.22);transition:transform .3s}
+.hang a:hover img{transform:translateY(-3px)}
+.floor{height:clamp(22px,3vw,40px);background:linear-gradient(#7a5a40,#5b4130);margin:0 calc(-1*max(5vw,16px))}
+.wallnote{max-width:1200px;margin:14px auto 0;font-size:14px;color:var(--soft)}
+@media(max-width:820px){.welcome{grid-template-columns:1fr}.visit{grid-template-columns:1fr 1fr}}
 
 /* artists */
-.artists{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.4vw,32px);margin-top:36px}
+.artists{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:36px}
 .acard{text-decoration:none;color:var(--ink);display:block}
-.acard .ph{aspect-ratio:4/5;overflow:hidden;background:var(--wall)}
+.acard .ph{aspect-ratio:4/5;overflow:hidden;background:var(--surf)}
 .acard img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
 .acard:hover img{transform:scale(1.03)}
 .acard h3{margin:16px 0 4px}
-.acard p{font-size:15px;color:var(--soft);margin:0}
-.tag{display:inline-block;font:500 13px Poppins,sans-serif;background:var(--yel);color:#1c0c0a;padding:3px 10px;border-radius:999px;margin-top:10px}
+.acard .th{font:400 15px Poppins,sans-serif;color:var(--ochre);margin:0 0 6px}
+.acard p{font-size:16px;color:var(--soft);margin:0}
 @media(max-width:760px){.artists{grid-template-columns:1fr}.acard .ph{aspect-ratio:1/1}}
 
-/* artworks grid */
-.wall{background:var(--wall)}
-.works{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:clamp(20px,3vw,40px) clamp(16px,2.4vw,32px);margin-top:28px}
+/* journey strip on home */
+.strip{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(12px,2vw,24px);margin-top:32px}
+.strip a{text-decoration:none;color:var(--earthink);display:block}
+.strip .t{aspect-ratio:1;overflow:hidden;background:#3a2c21}
+.strip img{width:100%;height:100%;object-fit:cover;opacity:.92;transition:opacity .3s}
+.strip a:hover img{opacity:1}
+.strip b{display:block;font:400 18px/1.25 Poppins,sans-serif;margin-top:12px}
+.strip span{font-size:15px;color:#c9b8a6}
+@media(max-width:820px){.strip{grid-template-columns:1fr 1fr}.strip a:last-child{grid-column:1/-1}.strip a:last-child .t{aspect-ratio:2/1}}
+
+/* artworks */
+.works{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:clamp(24px,3vw,44px) clamp(18px,2.4vw,32px)}
 .work{text-decoration:none;color:var(--ink);display:flex;flex-direction:column}
-.work .frame{aspect-ratio:4/5;display:grid;place-items:center;background:var(--bg);padding:18px;border:1px solid var(--line)}
-.work img{max-height:100%;max-width:100%;object-fit:contain;box-shadow:0 2px 10px rgba(0,0,0,.18)}
-.work .soon{font:400 15px Poppins,sans-serif;color:var(--soft);text-align:center;border:1.5px dashed var(--line);width:72%;aspect-ratio:4/5;display:grid;place-items:center;padding:12px}
+.work .frame{aspect-ratio:1;display:grid;place-items:center;background:var(--surf);padding:22px}
+.work img{max-height:100%;max-width:100%;object-fit:contain;box-shadow:0 1px 2px rgba(43,33,25,.25),4px 8px 14px rgba(43,33,25,.18)}
 .work h3{font-size:19px;margin:14px 0 2px}
-.work .meta{font-size:14px;color:var(--soft);line-height:1.45}
-.work .price{font:500 15px Poppins,sans-serif;margin-top:6px;white-space:nowrap}
-.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin-top:28px}
-.tools label{display:grid;gap:4px;font:500 13px Poppins,sans-serif;color:var(--soft)}
-.tools input,.tools select{font:16px Inter,sans-serif;height:46px;padding:0 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);min-width:200px}
-.count{margin-left:auto;font-size:14px;color:var(--soft);padding-bottom:12px}
+.work .meta{font-size:15px;color:var(--soft);line-height:1.45}
+.work .price{font-weight:600;margin-top:6px;white-space:nowrap}
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:28px 0 8px}
+.tools label{display:grid;gap:4px;font-size:14px;color:var(--soft)}
+.tools input,.tools select{font:16px Figtree,sans-serif;height:48px;padding:0 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--surf);color:var(--ink);min-width:210px}
+.count{margin-left:auto;font-size:15px;color:var(--soft);padding-bottom:12px}
+.group{padding-top:clamp(32px,4vw,56px)}
+.group header{position:static;background:none;border:0;padding:0;display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;margin-bottom:20px}
+.group h2{font-size:clamp(26px,3vw,36px)}
+.group header a{font:400 15px Poppins,sans-serif}
 .empty{padding:40px 0;color:var(--soft)}
 @media(max-width:600px){.tools label,.tools input,.tools select{width:100%}.count{margin-left:0}}
 
-/* journey */
-.route{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:relative;margin:40px 0 8px}
-.route::before{content:"";position:absolute;left:10%;right:10%;top:15px;height:3px;background:var(--yel)}
-.route a{position:relative;text-align:center;text-decoration:none;color:#fff;font:500 15px/1.3 Poppins,sans-serif;padding:0 6px}
-.route a::before{content:"";display:block;width:32px;height:32px;margin:0 auto 12px;border-radius:50%;background:var(--red);border:3px solid var(--yel)}
-.route a:last-child::before{background:var(--yel)}
-.redband{background:var(--red);color:#fff}
-.redband h2{color:var(--yel)}
-.redband .lead{color:#fff}
-.stage{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.3fr);gap:clamp(24px,5vw,72px);padding-block:clamp(32px,4vw,56px);border-top:1px solid var(--line)}
-.stage h3{font-size:clamp(28px,3.4vw,40px)}
-.stage .sub{font:400 18px Poppins,sans-serif;color:var(--link);margin-top:8px}
-.prompt{margin-top:18px;padding:16px 20px;background:var(--wall);border-left:3px solid var(--red);font:400 17px/1.45 Poppins,sans-serif}
-.prompt span{display:block;font-size:13px;color:var(--soft);margin-bottom:2px}
-@media(max-width:760px){.route{grid-template-columns:1fr;gap:18px;text-align:left}.route::before{left:14px;right:auto;top:10px;bottom:10px;width:3px;height:auto}.route a{display:flex;align-items:center;gap:14px;text-align:left}.route a::before{margin:0;flex:none}.stage{grid-template-columns:1fr}}
+/* journey page */
+.stage{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(24px,5vw,72px);padding-block:clamp(40px,5vw,72px);border-top:1px solid var(--line);scroll-margin-top:80px}
+.stage .n{font:300 15px Poppins,sans-serif;color:var(--soft);margin-bottom:6px}
+.stage h3{font-size:clamp(30px,3.6vw,44px);font-weight:300}
+.stage .sub{font:400 18px Poppins,sans-serif;color:var(--ochre);margin:10px 0 18px}
+.prompt{margin-top:20px;padding:18px 22px;background:var(--surf);font:300 19px/1.45 Poppins,sans-serif}
+.prompt span{display:block;font:500 14px Figtree,sans-serif;color:var(--soft);margin-bottom:4px}
+.pair{display:flex;align-items:center;gap:6%;background:var(--surf);padding:clamp(20px,4vw,48px)}
+.pair a{display:block;flex-basis:0}
+.pair img{width:100%;box-shadow:0 1px 2px rgba(43,33,25,.25),5px 9px 16px rgba(43,33,25,.2)}
+.pair figcaption{grid-column:1/-1}
+.cap{font-size:15px;color:var(--soft);margin-top:12px}
+.flow{font:300 clamp(20px,2.2vw,26px)/1.5 Poppins,sans-serif;max-width:40ch}
+@media(max-width:820px){.stage{grid-template-columns:1fr}}
 
 /* about */
-.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px)}
-.qs{list-style:none;padding:0;margin:0;display:grid;gap:2px;background:var(--line)}
-.qs li{background:var(--bg);padding:16px 4px;font:400 18px/1.4 Poppins,sans-serif}
-.note{background:var(--wall)}
-.note blockquote{margin:0;font:300 clamp(19px,2vw,23px)/1.55 Poppins,sans-serif;max-width:60ch}
-.note cite{display:block;margin-top:20px;font:500 17px Poppins,sans-serif;font-style:normal}
-.obj{counter-reset:o;list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px 32px}
-.obj li{padding-top:14px;border-top:2px solid var(--red)}
-@media(max-width:760px){.two{grid-template-columns:1fr}}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(28px,5vw,80px)}
+.qs{list-style:none;padding:0;margin:0}
+.qs li{padding:14px 0;border-bottom:1px solid var(--line);font:300 19px/1.4 Poppins,sans-serif}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:32px}
+.three h3{font-weight:300;font-size:30px;margin-bottom:10px}
+.three p{color:var(--soft);font-size:16px}
+blockquote{margin:0;font:300 clamp(19px,2vw,23px)/1.6 Poppins,sans-serif;max-width:58ch}
+cite{display:block;margin-top:18px;font:500 17px Poppins,sans-serif;font-style:normal}
+.obj{padding-left:1.2em;margin:0;display:grid;gap:10px;max-width:70ch}
+@media(max-width:820px){.two,.three{grid-template-columns:1fr}}
 
 /* profile */
 .prof{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,80px);align-items:start}
 .prof .ph{position:sticky;top:88px}
 .prof .ph img{width:100%;aspect-ratio:4/5;object-fit:cover}
-.prof h1{font-size:clamp(40px,5.4vw,68px)}
-.prof .theme{font:400 19px Poppins,sans-serif;color:var(--link);margin:10px 0 24px}
-.prof h2{font-size:24px;margin:32px 0 12px}
-.ig{display:inline-flex;align-items:center;gap:8px;font:500 15px Poppins,sans-serif;margin-top:8px}
-.back{display:inline-block;margin-bottom:24px;font:500 15px Poppins,sans-serif;text-decoration:none}
+.prof h1{font-size:clamp(40px,5.4vw,64px);font-weight:300}
+.prof .theme{font:400 19px Poppins,sans-serif;color:var(--ochre);margin:10px 0 24px}
+.prof h2{font-size:26px;font-weight:400;margin:36px 0 12px}
+.back{display:inline-block;margin-bottom:24px;font:400 15px Poppins,sans-serif}
 @media(max-width:760px){.prof{grid-template-columns:1fr}.prof .ph{position:static}.prof .ph img{aspect-ratio:1/1}}
 
 /* artwork detail */
 .wd{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
-.wd .frame{background:var(--wall);padding:clamp(20px,4vw,48px);display:grid;place-items:center;cursor:zoom-in;border:0;width:100%}
-.wd .frame img{max-height:72vh;box-shadow:0 3px 18px rgba(0,0,0,.22)}
-.wd h1{font-size:clamp(36px,4.6vw,56px)}
+.wd .frame{background:var(--surf);padding:clamp(24px,5vw,64px);display:grid;place-items:center;cursor:zoom-in;border:0;width:100%}
+.wd .frame img{max-height:70vh;box-shadow:0 1px 2px rgba(43,33,25,.25),6px 12px 22px rgba(43,33,25,.22)}
+.wd h1{font-size:clamp(36px,4.6vw,54px);font-weight:300}
 .wd dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:10px 20px;margin:24px 0;font-size:16px}
 .wd dt{color:var(--soft)}
 .wd dd{margin:0}
-.wd .price{font:500 26px Poppins,sans-serif;white-space:nowrap}
-.avail{display:inline-block;font:500 13px Poppins,sans-serif;padding:3px 10px;border-radius:999px;background:#d9f2df;color:#0f5a25;margin-left:10px;vertical-align:middle}
-.mail{font-size:14px;color:var(--soft);margin-top:10px}
+.wd .price{font:400 28px Poppins,sans-serif;white-space:nowrap;margin-right:12px}
+.mail{font-size:15px;color:var(--soft);margin-top:12px}
+.next{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:56px;padding-top:24px;border-top:1px solid var(--line)}
+.next a{text-decoration:none;color:var(--ink)}
+.next span{display:block;font-size:14px;color:var(--soft)}
+.next b{font:400 19px Poppins,sans-serif}
+.next a:last-child{text-align:right}
 @media(max-width:760px){.wd{grid-template-columns:1fr}}
 
-.lb{position:fixed;inset:0;z-index:50;background:rgba(10,3,2,.94);display:grid;place-items:center;padding:24px;cursor:zoom-out}
+.lb{position:fixed;inset:0;z-index:50;background:rgba(24,18,13,.95);display:grid;place-items:center;padding:24px;cursor:zoom-out}
 .lb img{max-width:100%;max-height:100%;object-fit:contain}
-.lb button{position:absolute;top:calc(16px + env(safe-area-inset-top,0px));right:16px;background:var(--yel);border:0;border-radius:999px;height:44px;padding:0 18px;font:500 15px Poppins,sans-serif;cursor:pointer}
+.lb button{position:absolute;top:calc(16px + env(safe-area-inset-top,0px));right:16px;background:var(--earthink);color:var(--earth);border:0;border-radius:999px;height:44px;padding:0 20px;font:500 15px Poppins,sans-serif;cursor:pointer}
 
 /* contact */
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:32px}
-.cards a{display:block;padding:22px;border:1.5px solid var(--line);text-decoration:none;color:var(--ink);border-radius:4px}
-.cards a:hover{border-color:var(--red)}
-.cards b{display:block;font:500 19px Poppins,sans-serif;margin-bottom:6px}
-.cards span{font-size:15px;color:var(--soft)}
-.big{font:500 clamp(22px,3vw,34px) Poppins,sans-serif;overflow-wrap:anywhere}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2px;margin-top:28px;background:var(--line)}
+.cards a{display:block;padding:24px;background:var(--bg);text-decoration:none;color:var(--ink)}
+.cards a:hover{background:var(--surf)}
+.cards b{display:block;font:400 20px Poppins,sans-serif;margin-bottom:6px}
+.cards span{font-size:16px;color:var(--soft)}
+.big{font:300 clamp(22px,3vw,36px) Poppins,sans-serif;overflow-wrap:anywhere}
+
+/* legal */
+.legal h3{margin:32px 0 10px}
 
 /* partners + footer */
-.partners{display:flex;flex-wrap:wrap;align-items:center;gap:28px 56px;margin-top:20px}
-.aad{height:72px;width:auto}
-.origins{font:500 30px/1 'Cormorant Garamond',Georgia,serif;letter-spacing:.06em;text-align:center}
-.origins small{display:block;font:400 12px Poppins,sans-serif;letter-spacing:.2em;margin-top:4px}
-footer{background:#1c0c0a;color:#eadfdb}
-footer .in{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:32px}
-footer a{color:#fff}
-footer .logo{font-size:34px}
-footer .fine{grid-column:1/-1;border-top:1px solid #3a2421;padding-top:20px;font-size:14px;color:#bba9a4;display:flex;flex-wrap:wrap;gap:8px 24px}
-footer h3{font-size:15px;color:var(--yel);margin-bottom:10px}
+.partners{display:flex;flex-wrap:wrap;align-items:center;gap:24px 56px}
+.aad{height:64px;width:auto}
+.origins{font:400 28px/1 Poppins,sans-serif;letter-spacing:.14em;text-align:center;font-weight:300}
+.origins small{display:block;font-size:11px;letter-spacing:.3em;margin-top:6px}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .aad{filter:invert(.92)}}
+:root[data-theme=dark] .aad{filter:invert(.92)}
+footer{background:var(--earth);color:var(--earthink)}
+footer .in{display:grid;grid-template-columns:minmax(0,1.5fr) repeat(2,minmax(0,1fr));gap:32px}
+footer a{color:var(--earthink)}
+footer .logo{font-size:30px;color:var(--earthink)}
+footer h3{font:500 15px Figtree,sans-serif;color:var(--sand);margin-bottom:10px}
 footer ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
-footer .aad{filter:invert(1);height:56px}
+footer .aad{filter:invert(.92)!important;height:50px}
+footer .fine{grid-column:1/-1;border-top:1px solid #4a3a2e;padding-top:20px;font-size:14px;color:#c9b8a6;display:flex;flex-wrap:wrap;gap:8px 24px}
 @media(max-width:760px){footer .in{grid-template-columns:1fr}}
-.redband .aad{filter:invert(1)}
 [data-view]{display:none}[data-view].on{display:block}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 
+<a class="skip" href="#main">Skip to content</a>
 <header>
   <div class="bar">
-    <a class="logo" href="#home">A-WOOO<small>A World of Our Own</small></a>
+    <a class="logo" href="#home">A-WOOO<span>A World of Our Own</span></a>
     <button class="menu" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
     <nav id="nav" aria-label="Main">
       <ul>
-        <li><a href="#home" data-nav="home">Home</a></li>
+        <li><a href="#home" data-nav="home">Welcome</a></li>
         <li><a href="#about" data-nav="about">About</a></li>
         <li><a href="#journey" data-nav="journey">The Journey</a></li>
         <li><a href="#artists" data-nav="artists">Artists</a></li>
@@ -196,66 +221,76 @@ footer .aad{filter:invert(1);height:56px}
   </div>
 </header>
 
-<main>
-<!-- HOME -->
+<main id="main">
+<!-- WELCOME -->
 <div data-view="home">
-  <section class="hero band">
-    <div class="heropic" role="img" aria-label="Three silhouettes on a red wall, from the exhibition poster"></div>
-    <div class="in"><div class="copy">
-      <h1>A-WOOO</h1>
-      <p class="sub">A World of Our Own</p>
-      <p class="who">A group exhibition by<b>Eunice Naa Palm, Theodora Norkai Tetteh and Mary&#8209;Amma Blankson</b></p>
-      <div class="facts">
-        <div><span>Opening</span>Sunday 29 November 2026</div>
-        <div><span>Time</span>6:00 PM</div>
-        <div><span>Venue</span>Accra Art District,<br>2nd Klaana Close, Accra</div>
+  <section class="band hero">
+    <div class="in welcome">
+      <div>
+        <h1>A-WOOO</h1>
+        <p class="sub">A World of Our Own</p>
       </div>
-      <div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn fill" href="#artworks">Explore the artworks</a><a class="btn" href="#journey">Walk the journey</a></div>
-    </div></div>
+      <div>
+        <p class="hello">Welcome. Thank you for being here.</p>
+        <p>A-WOOO began with a simple idea: that we all carry worlds within us. Three artists, Eunice Naa Palm, Theodora Norkai Tetteh and Mary&#8209;Amma Blankson, invite you into theirs. Notice what draws you in, what makes you pause and what feels familiar. There are no wrong interpretations.</p>
+        <dl class="visit">
+          <div><dt>Opening</dt><dd>Sun 29 Nov 2026</dd></div>
+          <div><dt>Time</dt><dd>6:00 PM</dd></div>
+          <div><dt>Venue</dt><dd>Accra Art District</dd></div>
+        </dl>
+        <div class="row"><a class="btn fill" href="#journey">Begin the journey</a><a class="btn" href="#artworks">See the artworks</a></div>
+      </div>
+    </div>
+    <div class="gwall">
+      <div class="hang" id="hang"></div>
+      <div class="floor"></div>
+    </div>
+    <p class="wallnote">Works shown to scale, hung on one centre line as in the gallery. Select a painting to see it up close.</p>
   </section>
 
   <section class="band">
-    <div class="in intro">
-      <div>
-        <h2>We all carry worlds within us.</h2>
-        <div class="persp">
-          <div><b>Feeling</b><span>The need to be recognised, understood and accepted.</span></div>
-          <div><b>Identity</b><span>The histories and experiences that shape who we are.</span></div>
-          <div><b>Possibility</b><span>The desire to imagine and transform.</span></div>
-        </div>
-      </div>
-      <div>
-        <p class="lead">Worlds shaped by the things we remember, the people who make us, the places we long for and the versions of ourselves we are still becoming.</p>
-        <p>A-WOOO brings together three artists whose practices move through painting, paper mâché, collage and mixed media. Each offers a different perspective on what it means to understand oneself, navigate the world and imagine possibilities beyond the familiar.</p>
-        <p>There is no single way to experience this exhibition, and there are no wrong interpretations.</p>
-        <a class="btn" href="#about">About the exhibition</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="band wall">
     <div class="in">
-      <h2>Meet the artists</h2>
+      <h2>Three artists, three worlds</h2>
       <div class="artists" id="homeArtists"></div>
     </div>
   </section>
 
-  <section class="band">
+  <section class="band earth">
     <div class="in">
       <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px">
-        <h2>From the exhibition</h2>
-        <a class="btn" href="#artworks">See all works</a>
+        <div><h2>A journey in five stages</h2><p class="lead" style="margin:14px 0 0">The exhibition unfolds like a story, from the worlds we carry to a world of our own.</p></div>
+        <a class="btn" href="#journey">Walk the journey</a>
       </div>
-      <div class="works" id="homeWorks"></div>
+      <div class="strip" id="strip"></div>
     </div>
   </section>
 
-  <section class="band redband">
-    <div class="in">
-      <h3 style="color:#fff">Presented by</h3>
-      <div class="partners">
-        <img class="aad" src="img/brand/aad-logo.png" alt="Accra Art District">
-        <div class="origins">ORIGINS<small>GALLERY</small></div>
+  <section class="band">
+    <div class="in two">
+      <div><h2>From the curator</h2></div>
+      <div>
+        <blockquote>
+          <p>Sometimes, these are worlds we inherit. Sometimes, they are worlds we create for ourselves. And sometimes, they are worlds we are still trying to understand. We hope that as you encounter these different worlds, you also find something of your own within them.</p>
+          <cite>Skittles, Curator</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" style="background:var(--surf)">
+    <div class="in two">
+      <div>
+        <h2>Visit</h2>
+        <p class="lead" style="margin-top:16px">Accra Art District<br>2nd Klaana Close, Accra</p>
+        <p>Opening: Sunday 29 November 2026, 6:00 PM</p>
+        <p><a href="#contact">Questions? Get in touch</a></p>
+      </div>
+      <div>
+        <h3 style="margin-bottom:20px">Presented by</h3>
+        <div class="partners">
+          <img class="aad" src="img/brand/aad-logo.png" alt="Accra Art District">
+          <div class="origins" role="img" aria-label="Origins Gallery">ORIGINS<small>GALLERY</small></div>
+        </div>
       </div>
     </div>
   </section>
@@ -263,33 +298,18 @@ footer .aad{filter:invert(1);height:56px}
 
 <!-- ABOUT -->
 <div data-view="about">
-  <section class="band redband">
-    <div class="in">
-      <h2>About A-WOOO</h2>
-      <p class="lead" style="margin-top:20px">A-WOOO: A World of Our Own is a group exhibition exploring the relationship between imagination, identity, longing and belonging through three distinct artistic practices.</p>
-    </div>
-  </section>
   <section class="band">
     <div class="in two">
+      <div><h2>About A-WOOO</h2></div>
       <div>
-        <h3 style="margin-bottom:14px">Overview</h3>
+        <p class="lead">A-WOOO: A World of Our Own is a group exhibition exploring the relationship between imagination, identity, longing and belonging through three distinct artistic practices.</p>
         <p>Bringing together Theodora Norkai Tetteh, Mary-Amma Blankson and Eunice Naa Palm, the exhibition considers the inner worlds individuals carry and the ways these worlds are shaped by memory, personal history, emotional experiences, cultural influences and imagination.</p>
         <p>Rather than presenting a singular interpretation of the human experience, A-WOOO creates a space for multiple perspectives to coexist. It invites visitors to encounter these individual worlds, recognise connections between them and reflect on the worlds they create and inhabit themselves.</p>
         <p>The exhibition proposes that a world of our own is not necessarily somewhere we escape to, but something we continually construct through our experiences, memories, desires and evolving sense of identity.</p>
       </div>
-      <div>
-        <h3 style="margin-bottom:14px">At its core, the exhibition asks</h3>
-        <ul class="qs">
-          <li>What does it mean to have a world of our own?</li>
-          <li>How do memory, identity and experience shape the worlds we inhabit?</li>
-          <li>How does imagination allow us to explore possibilities beyond our immediate reality?</li>
-          <li>Where do we find comfort, freedom and belonging?</li>
-          <li>Can individual experiences create shared points of understanding?</li>
-        </ul>
-      </div>
     </div>
   </section>
-  <section class="band wall">
+  <section class="band" style="background:var(--surf)">
     <div class="in two">
       <div><h2>Curatorial statement</h2></div>
       <div>
@@ -300,7 +320,7 @@ footer .aad{filter:invert(1);height:56px}
         <p>Their works move between tenderness and self-discovery, personal history and imagined realities. While each artist approaches these ideas differently, their practices meet in a shared exploration of what it means to create, inhabit and belong to a world of one's own.</p>
         <p>Rather than offering a singular interpretation, the exhibition invites visitors to move between these perspectives, make their own connections and recognise something of themselves within the works.</p>
         <p>Perhaps a world of our own is not somewhere we have to escape to. Perhaps it is something we are continually creating, discovering and carrying within us.</p>
-        <p><b>Welcome to A-WOOO.</b></p>
+        <p>Welcome to A-WOOO.</p>
       </div>
     </div>
   </section>
@@ -308,45 +328,57 @@ footer .aad{filter:invert(1);height:56px}
     <div class="in">
       <h2>Feeling, identity and possibility</h2>
       <p class="lead" style="margin-top:16px">Our feelings shape our identities. Our identities influence what we desire. Our desires and imagination influence who we become.</p>
-      <div class="artists">
-        <a class="acard" href="#artist-theodora-norkai-tetteh"><h3>Feeling</h3><p>The need to be recognised, understood and accepted. Through Theodora's practice, visitors encounter the emotional dimensions of belonging, visibility and comfort.</p><span class="tag">Theodora Norkai Tetteh</span></a>
-        <a class="acard" href="#artist-mary-amma-blankson"><h3>Identity</h3><p>The histories, relationships and experiences that shape our understanding of ourselves. Through Mary-Amma's practice, visitors encounter cultural inheritance, personal history and the complexity of identity.</p><span class="tag">Mary-Amma Blankson</span></a>
-        <a class="acard" href="#artist-eunice-naa-palm"><h3>Possibility</h3><p>The desire to imagine, transform and explore what lies beyond the familiar. Through Eunice's practice, visitors encounter imagination, longing and becoming.</p><span class="tag">Eunice Naa Palm</span></a>
+      <div class="three">
+        <div><h3>Feeling</h3><p>The need to be recognised, understood and accepted. Through <a href="#artist-theodora-norkai-tetteh">Theodora's</a> practice, visitors encounter the emotional dimensions of belonging, visibility and comfort.</p></div>
+        <div><h3>Identity</h3><p>The histories, relationships and experiences that shape our understanding of ourselves. Through <a href="#artist-mary-amma-blankson">Mary-Amma's</a> practice, visitors encounter cultural inheritance, personal history and the complexity of identity.</p></div>
+        <div><h3>Possibility</h3><p>The desire to imagine, transform and explore what lies beyond the familiar. Through <a href="#artist-eunice-naa-palm">Eunice's</a> practice, visitors encounter imagination, longing and becoming.</p></div>
       </div>
     </div>
   </section>
-  <section class="band note">
+  <section class="band earth">
     <div class="in two">
       <div><h2>Curator's note</h2></div>
       <div>
         <blockquote>
           <p>A-WOOO began with a simple but meaningful idea: that we all carry worlds within us. Worlds shaped by our memories, identities, experiences, desires and imaginations. Sometimes, these are worlds we inherit. Sometimes, they are worlds we create for ourselves. And sometimes, they are worlds we are still trying to understand.</p>
           <p>Through this exhibition, we bring together three women with distinct artistic practices and perspectives. While their approaches and expressions differ, their works invite us to think about what it means to be seen, to understand who we are, to long for something beyond our present reality and to find a place where we can fully belong.</p>
-          <p>Pay attention to what draws you in, what makes you pause, what challenges you and what feels familiar. We hope that as you encounter these different worlds, you also find something of your own within them.</p>
+          <p>As you move through the exhibition, pay attention to what draws you in, what makes you pause, what challenges you and what feels familiar. We hope that as you encounter these different worlds, you also find something of your own within them.</p>
           <cite>Skittles, Curator</cite>
         </blockquote>
       </div>
     </div>
   </section>
   <section class="band">
-    <div class="in">
-      <h2 style="margin-bottom:28px">Objectives</h2>
-      <ol class="obj">
-        <li>Present three distinct artistic practices within a cohesive exhibition framework.</li>
-        <li>Encourage reflection on imagination, identity, longing and belonging.</li>
-        <li>Create meaningful relationships between artworks through thoughtful selection and arrangement.</li>
-        <li>Give the artists a platform to present their practices and connect with audiences.</li>
-        <li>Encourage dialogue between artists, collectors, creatives and the wider community.</li>
-        <li>Create an accessible and engaging visitor experience.</li>
-      </ol>
+    <div class="in two">
+      <div><h2>The exhibition asks</h2></div>
+      <div>
+        <ul class="qs">
+          <li>What does it mean to have a world of our own?</li>
+          <li>How do memory, identity and experience shape the worlds we inhabit?</li>
+          <li>How does imagination allow us to explore possibilities beyond our immediate reality?</li>
+          <li>Where do we find comfort, freedom and belonging?</li>
+          <li>Can individual experiences create shared points of understanding?</li>
+        </ul>
+      </div>
     </div>
   </section>
-  <section class="band redband">
-    <div class="in">
-      <h3 style="color:#fff">Presented by Origins Gallery and Accra Art District</h3>
-      <div class="partners">
-        <img class="aad" src="img/brand/aad-logo.png" alt="Accra Art District">
-        <div class="origins">ORIGINS<small>GALLERY</small></div>
+  <section class="band" style="background:var(--surf)">
+    <div class="in two">
+      <div><h2>Objectives</h2></div>
+      <div>
+        <ol class="obj">
+          <li>Present three distinct artistic practices within a cohesive exhibition.</li>
+          <li>Encourage reflection on imagination, identity, longing and belonging.</li>
+          <li>Create meaningful relationships between artworks through thoughtful selection and arrangement.</li>
+          <li>Give the artists a platform to present their practices and connect with audiences.</li>
+          <li>Encourage dialogue between artists, collectors, creatives and the wider community.</li>
+          <li>Create an accessible and engaging visitor experience.</li>
+        </ol>
+        <h3 style="margin:40px 0 20px">Presented by Origins Gallery and Accra Art District</h3>
+        <div class="partners">
+          <img class="aad" src="img/brand/aad-logo.png" alt="Accra Art District">
+          <div class="origins" role="img" aria-label="Origins Gallery">ORIGINS<small>GALLERY</small></div>
+        </div>
       </div>
     </div>
   </section>
@@ -354,21 +386,23 @@ footer .aad{filter:invert(1);height:56px}
 
 <!-- JOURNEY -->
 <div data-view="journey">
-  <section class="band redband">
-    <div class="in">
-      <h2>The exhibition journey</h2>
-      <p class="lead" style="margin-top:16px">Think of the exhibition as a story that unfolds through five stages. The arrangement isn't meant to tell you what to see or feel. The connections you make are entirely your own.</p>
-      <div class="route">
-        <a href="#journey-1">The Beginning</a>
-        <a href="#journey-2">The Longing</a>
-        <a href="#journey-3">Worlds Apart</a>
-        <a href="#journey-4">Beneath the Surface</a>
-        <a href="#journey-5">A World of Our Own</a>
+  <section class="band">
+    <div class="in two">
+      <div><h2>The exhibition journey</h2></div>
+      <div>
+        <p class="lead">Think of the exhibition as a story that unfolds in five stages, from the worlds we carry within us to a world of our own.</p>
+        <p>This arrangement isn't meant to tell you what to see or feel. It is simply a way of moving through the space. The connections you make, the works you gravitate towards and the meanings you take away are entirely your own.</p>
       </div>
     </div>
   </section>
-  <section class="band" style="padding-top:12px">
+  <section class="band" style="padding-top:0">
     <div class="in" id="stages"></div>
+  </section>
+  <section class="band earth">
+    <div class="in two">
+      <div><h2>How the stages connect</h2></div>
+      <div><p class="flow">We begin with what we are given, reach for what we long for, meet worlds unlike our own, look beneath the surface of ourselves, and arrive somewhere that holds all of it at once.</p></div>
+    </div>
   </section>
 </div>
 
@@ -383,60 +417,82 @@ footer .aad{filter:invert(1);height:56px}
   </section>
 </div>
 
-<!-- ARTIST PROFILE -->
 <div data-view="artist"><section class="band"><div class="in" id="profile"></div></section></div>
 
 <!-- ARTWORKS -->
 <div data-view="artworks">
-  <section class="band wall">
+  <section class="band">
     <div class="in">
       <h2>The artworks</h2>
-      <p class="lead" style="margin-top:16px">Every work in A-WOOO. Select a work to see its details or enquire about buying it.</p>
+      <p class="lead" style="margin-top:16px">All nine works, in the order of the exhibition journey. Select a work to see it up close, read about it or enquire about buying it.</p>
       <div class="tools">
-        <label for="q">Search by title<input id="q" type="search" placeholder="e.g. Moon"></label>
+        <label for="q">Search by title<input id="q" type="search" placeholder="For example, Moon"></label>
         <label for="fa">Artist<select id="fa"></select></label>
         <label for="fm">Medium<select id="fm"></select></label>
-        <span class="count" id="count"></span>
+        <span class="count" id="count" aria-live="polite"></span>
       </div>
-      <div class="works" id="allWorks"></div>
+      <div id="allWorks"></div>
     </div>
   </section>
 </div>
 
-<!-- ARTWORK DETAIL -->
 <div data-view="work"><section class="band"><div class="in" id="work"></div></section></div>
 
 <!-- CONTACT -->
 <div data-view="contact">
-  <section class="band redband">
-    <div class="in">
-      <h2>Contact and enquiries</h2>
-      <p class="lead" style="margin-top:16px">For questions about the exhibition, buying an artwork, the artists or working with us, write to</p>
-      <p class="big"><a href="mailto:accraartdistrict@gmail.com" style="color:#fff">accraartdistrict@gmail.com</a></p>
-    </div>
-  </section>
   <section class="band">
+    <div class="in two">
+      <div><h2>Contact and enquiries</h2></div>
+      <div>
+        <p class="lead">For questions about the exhibition, buying an artwork, the artists or working with us, email</p>
+        <p class="big"><a href="mailto:accraartdistrict@gmail.com">accraartdistrict@gmail.com</a></p>
+        <p class="muted">Selecting a topic below opens your email app with a subject line filled in.</p>
+      </div>
+    </div>
     <div class="in">
-      <h3>What would you like to ask about?</h3>
       <div class="cards">
-        <a href="mailto:accraartdistrict@gmail.com?subject=A-WOOO%3A%20General%20enquiry"><b>The exhibition</b><span>Visiting, opening hours, events and general questions.</span></a>
+        <a href="mailto:accraartdistrict@gmail.com?subject=A-WOOO%3A%20General%20enquiry"><b>The exhibition</b><span>Visiting, events and general questions.</span></a>
         <a href="mailto:accraartdistrict@gmail.com?subject=A-WOOO%3A%20Artwork%20purchase%20enquiry"><b>Buying an artwork</b><span>Prices, availability, payment and collection. Mention the title of the work.</span></a>
         <a href="mailto:accraartdistrict@gmail.com?subject=A-WOOO%3A%20Artist%20enquiry"><b>The artists</b><span>Commissions, studio visits and introductions.</span></a>
-        <a href="mailto:accraartdistrict@gmail.com?subject=A-WOOO%3A%20Partnership%20enquiry"><b>Partnerships</b><span>Collaborations, sponsorship and press.</span></a>
+        <a href="mailto:accraartdistrict@gmail.com?subject=A-WOOO%3A%20Partnership%20or%20press%20enquiry"><b>Partnerships and press</b><span>Collaborations, sponsorship and media.</span></a>
       </div>
-      <div class="two" style="margin-top:56px">
-        <div>
-          <h3 style="margin-bottom:10px">Visit</h3>
-          <p>Accra Art District<br>2nd Klaana Close, Accra, Ghana</p>
-          <p class="muted">Opening: Sunday 29 November 2026, 6:00 PM</p>
-        </div>
-        <div>
-          <h3 style="margin-bottom:10px">Follow</h3>
-          <p>Origins Gallery: <a href="https://www.instagram.com/origins.accra/">@origins.accra</a><br>
-          Eunice Naa Palm: <a href="https://www.instagram.com/naatheartist/">@naatheartist</a><br>
-          Theodora Norkai Tetteh: <a href="https://www.instagram.com/norkai_/">@norkai_</a><br>
-          Mary-Amma Blankson: <a href="https://www.instagram.com/maryammablankson/">@maryammablankson</a></p>
-        </div>
+    </div>
+  </section>
+  <section class="band" style="background:var(--surf)">
+    <div class="in two">
+      <div>
+        <h3 style="margin-bottom:10px">Visit</h3>
+        <p>Accra Art District<br>2nd Klaana Close, Accra, Ghana</p>
+        <p class="muted">Opening: Sunday 29 November 2026, 6:00 PM</p>
+      </div>
+      <div>
+        <h3 style="margin-bottom:10px">Follow on Instagram</h3>
+        <p>Origins Gallery: <a href="https://www.instagram.com/origins.accra/">@origins.accra</a><br>
+        Eunice Naa Palm: <a href="https://www.instagram.com/naatheartist/">@naatheartist</a><br>
+        Theodora Norkai Tetteh: <a href="https://www.instagram.com/norkai_/">@norkai_</a><br>
+        Mary-Amma Blankson: <a href="https://www.instagram.com/maryammablankson/">@maryammablankson</a></p>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- PRIVACY AND TERMS -->
+<div data-view="privacy">
+  <section class="band">
+    <div class="in two legal">
+      <div><h2>Privacy and terms</h2></div>
+      <div>
+        <p class="lead">This website is run on behalf of A-WOOO: A World of Our Own, presented by Origins Gallery and Accra Art District, 2nd Klaana Close, Accra, Ghana.</p>
+        <h3>What we collect</h3>
+        <p>This website does not use cookies, analytics or tracking, and it has no forms that store your information. Its fonts and images are served from this website, not from third parties.</p>
+        <p>If you email us, we receive your email address and whatever you choose to write. We use it only to reply to you and to handle your enquiry, and we do not sell or share it. To ask what we hold about you or to have it deleted, email <a href="mailto:accraartdistrict@gmail.com">accraartdistrict@gmail.com</a>.</p>
+        <h3>Links to other sites</h3>
+        <p>Links to Instagram take you to a service with its own privacy policy.</p>
+        <h3>Artwork sales</h3>
+        <p>Prices are shown in Ghana cedis and every work is subject to availability. A sale is only agreed once the gallery confirms it to you in writing. Payment, delivery and any returns are arranged directly with the gallery at the time of purchase.</p>
+        <h3>Images and copyright</h3>
+        <p>All artworks and artwork photographs are © the artists. Please do not reproduce them without permission. You are welcome to share links to this website.</p>
+        <p class="muted">Last updated 29 November 2026.</p>
       </div>
     </div>
   </section>
@@ -448,9 +504,9 @@ footer .aad{filter:invert(1);height:56px}
     <div>
       <a class="logo" href="#home">A-WOOO</a>
       <p style="margin-top:8px">A World of Our Own. A group exhibition by Eunice Naa Palm, Theodora Norkai Tetteh and Mary-Amma Blankson.</p>
-      <div class="partners" style="margin-top:12px">
+      <div class="partners" style="margin-top:16px">
         <img class="aad" src="img/brand/aad-logo.png" alt="Accra Art District">
-        <div class="origins" style="font-size:24px">ORIGINS<small>GALLERY</small></div>
+        <div class="origins" role="img" aria-label="Origins Gallery" style="font-size:22px">ORIGINS<small>GALLERY</small></div>
       </div>
     </div>
     <div>
@@ -459,23 +515,24 @@ footer .aad{filter:invert(1);height:56px}
     </div>
     <div>
       <h3>Get in touch</h3>
-      <ul><li><a href="mailto:accraartdistrict@gmail.com">accraartdistrict@gmail.com</a></li><li><a href="https://www.instagram.com/origins.accra/">Instagram @origins.accra</a></li><li>2nd Klaana Close, Accra</li></ul>
+      <ul><li><a href="mailto:accraartdistrict@gmail.com">accraartdistrict@gmail.com</a></li><li><a href="https://www.instagram.com/origins.accra/">Instagram: @origins.accra</a></li><li>2nd Klaana Close, Accra</li></ul>
     </div>
     <div class="fine">
-      <span>© 2026 A-WOOO: A World of Our Own. Presented by Origins Gallery × Accra Art District.</span>
-      <span>All artworks © the artists. Images may not be reproduced without permission.</span>
+      <span>© 2026 A-WOOO: A World of Our Own. Presented by Origins Gallery and Accra Art District.</span>
+      <span>All artworks © the artists.</span>
+      <a href="#privacy">Privacy and terms</a>
     </div>
   </div>
 </footer>
 
-<div class="lb" id="lb" hidden><button id="lbClose">Close</button><img id="lbImg" alt=""></div>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Enlarged artwork"><button id="lbClose">Close</button><img id="lbImg" alt=""></div>
 
 <script>
 {
 const EMAIL='accraartdistrict@gmail.com';
 const ARTISTS=[
  {slug:'eunice-naa-palm',name:'Eunice Naa Palm',theme:'The World of Possibility',photo:'img/artists/eunice-naa-palm.jpg',ig:'naatheartist',
-  short:'Ghanaian multidisciplinary artist working across painting, collage, photography and mixed media.',
+  short:'Multidisciplinary artist in Accra working across painting, collage, photography and mixed media.',
   practice:'Painting, collage, photography, pastels and mixed media, including wood panels that connect into larger compositions.',
   bio:['Eunice Naa Palm is a Ghanaian multidisciplinary artist based in Accra. She has completed her studies in Painting and Sculpture at Kwame Nkrumah University of Science and Technology (KNUST). Her practice moves between painting, collage, photography, and other mixed-media approaches, with collage playing an important role in her process.','She brings together images, colors, textures, objects, and painted forms, often layering and rearranging them as the work develops. Her practice grows from her attraction to beauty, femininity, spirituality, nature, surreal imagery, fashion, music, and things she finds unusual or fascinating. Through this intuitive and experimental process, she creates atmospheric compositions that explore her interest in becoming and the uncertainty of growing into new versions of ourselves.'],
   statement:['My practice grows from my attraction to beauty, femininity, spirituality, nature, surreal imagery, fashion, music, symbolic objects, and things I find unusual or fascinating. I am especially drawn to earthy colours, plants, decorative details, glittering elements, and darker or strange imagery.','A lot of my work starts with a feeling of longing. Sometimes it is wanting to be somewhere else, wanting to experience a certain atmosphere, or wanting to hold onto a feeling. I don’t usually try to show these things exactly as I imagine them. Instead, I bring together different images, colours, textures, objects, and painted forms to create something that carries that feeling.','I am also interested in the idea of becoming and what it feels like to grow into a version of yourself that you don’t fully know yet. This connects closely to the way I use collage. I can put different things together, cover parts, take things away, bring something back, or change what was already there. I see a similarity between this process and the way we change as people. We don’t completely leave every earlier version of ourselves behind. Some parts stay, some get covered, some change, and some return in different ways.','My process moves between painting, collage, photography, pastels, and other mixed-media elements. I work with images, colours, textures, objects, and painted forms, building them together on the surface. I like the process of seeing how these different elements can exist alongside each other and how the overall piece changes through that interaction. I also work with individual wood panels that can connect to form one larger composition while still functioning as separate works.']},
@@ -490,43 +547,53 @@ const ARTISTS=[
   bio:['Mary-Amma Blankson is a junior attending Tufts University in Boston. She is enrolled in their Combined Degree program for a BS in Biopsychology, a BFA in Fine Art, and a minor in Africana Studies. Her primary artistic mediums are oil painting and small-scale sculpture. To combine her three areas of study, she is interested in public perception of widespread cultural symbols and public art.'],
   statement:['I am an oil painter and sculptor focused on the figure and portraiture through traditional and non-traditional lenses. Much of my work explores my experiences as a biracial, African American woman in America, diving into histories to make sense of the present and future. Joyful aspects and more troubling sentiments are represented equally, encompassing every side of my identity.','While my work began as oil portraits, it has crossed into the tactile, chemical, and time-based realm through texture, experimentation, and ephemeral materiality. In this way, my practice is not an expression of my culture; it is my culture, from the materials (palm oil, fabric, spice) to the form it takes on (dancers, family, symbols). Both subject and material are testimonial to my family and our histories that reverberate into the present. Beyond this, tactility facilitates my goal of making the act of embracing one done by the maker, the subject, and the viewer.']}
 ];
+// w,h in cm (width × height as hung); s = journey stage index
 const WORKS=[
- {id:'palm-01',a:'eunice-naa-palm',t:'Untitled I',y:2026,m:'Acrylic on canvas',k:'Acrylic',d:'72 × 44 in',p:'GH₵ 21,500',img:'img/art/palm-01-untitled-i.jpg',desc:'A collection of images, objects and forms brought together in a dreamlike arrangement, where contrasting colours and unexpected elements coexist.'},
- {id:'tetteh-01',a:'theodora-norkai-tetteh',t:'In Between',y:2026,m:'Paper mâché and acrylic on canvas',k:'Paper mâché and acrylic',d:'50 × 70 cm',p:'GH₵ 6,500',img:'img/art/tetteh-01-in-between.jpg',desc:'A woman looks into a mirror, but her reflection is blurry. The woman is made in paper mâché; the rest is painted in acrylic.'},
- {id:'palm-03',a:'eunice-naa-palm',t:'The Arrangement',y:2026,m:'Mixed media on canvas',k:'Mixed media',d:'72 × 48 in',p:'GH₵ 23,000',img:'img/art/palm-03-the-arrangement.jpg',desc:'A playful mix of flowers, fruits, butterflies and everyday objects, all coming together in a colourful collage full of little surprises.'},
- {id:'blankson-01',a:'mary-amma-blankson',t:'Young Fern',y:2026,m:'Water-mixable oil on canvas',k:'Oil',d:'50 × 40 cm',p:'GH₵ 6,500',img:'',desc:''},
- {id:'tetteh-02',a:'theodora-norkai-tetteh',t:'Under the Moon',y:2026,m:'Paper mâché and acrylic on canvas',k:'Paper mâché and acrylic',d:'76 × 91 cm',p:'GH₵ 8,500',img:'img/art/tetteh-02-under-the-moon.jpg',desc:'A night sky with a moon. The moon is made in paper mâché; the sky is painted in acrylic.'},
- {id:'palm-04',a:'eunice-naa-palm',t:'OKUNKO',y:2026,m:'Acrylic paint on canvas',k:'Acrylic',d:'30 × 40 cm',p:'GH₵ 3,500',img:'img/art/palm-04-okunko.jpg',desc:'Meet Okunko. A woman born from my imagination, inspired by my own image and the beauty of the woman I see myself becoming.'},
- {id:'blankson-02',a:'mary-amma-blankson',t:'The Recital',y:2026,m:'Water-mixable oil on canvas',k:'Oil',d:'60 × 80 cm',p:'GH₵ 12,500',img:'',desc:''},
- {id:'palm-02',a:'eunice-naa-palm',t:'Untitled II',y:2026,m:'Acrylic on canvas',k:'Acrylic',d:'30 × 40 cm',p:'GH₵ 6,500',img:'img/art/palm-02-untitled-ii.jpg',desc:'A smaller arrangement of recurring imagery, bringing together butterflies, flowers, organic forms and familiar objects in a playful, dreamlike composition.'},
- {id:'palm-05',a:'eunice-naa-palm',t:'Untitled',y:2026,m:'Acrylic paint on canvas',k:'Acrylic',d:'72 × 48 in',p:'GH₵ 23,000',img:'img/art/palm-05-untitled.jpg',desc:'A painting inspired by the many things that catch my attention and stay with me.'}
+ {id:'blankson-02',s:0,a:'mary-amma-blankson',t:'The Recital',y:2026,m:'Water-mixable oil on canvas',k:'Oil',d:'60 × 80 cm',w:80,h:60,p:'GH₵ 12,500',img:'img/art/blankson-02-the-recital.jpg',alt:'Two small girls in tutus on a sofa, smiling, one with her arm raised high',desc:''},
+ {id:'palm-02',s:0,a:'eunice-naa-palm',t:'Untitled II',y:2026,m:'Acrylic on canvas',k:'Acrylic',d:'30 × 40 cm',w:30,h:40,p:'GH₵ 6,500',img:'img/art/palm-02-untitled-ii.jpg',alt:'A butterfly, a bow, an eye with falling drops, a candle and a key in yellow and brown on black',desc:'A smaller arrangement of recurring imagery, bringing together butterflies, flowers, organic forms and familiar objects in a playful, dreamlike composition.'},
+ {id:'palm-04',s:1,a:'eunice-naa-palm',t:'OKUNKO',y:2026,m:'Acrylic paint on canvas',k:'Acrylic',d:'30 × 40 cm',w:30,h:40,p:'GH₵ 3,500',img:'img/art/palm-04-okunko.jpg',alt:'A woman in profile with eyes closed, her locs adorned with gold rings, against an orange ground',desc:'Meet Okunko. A woman born from my imagination, inspired by my own image and the beauty of the woman I see myself becoming.'},
+ {id:'palm-05',s:1,a:'eunice-naa-palm',t:'Untitled',y:2026,m:'Acrylic paint on canvas',k:'Acrylic',d:'72 × 48 in',w:122,h:183,p:'GH₵ 23,000',img:'img/art/palm-05-untitled.jpg',alt:'Flowers, suns, mushrooms, a black cat and collaged images on a warm brown ground',desc:'A painting inspired by the many things that catch my attention and stay with me.'},
+ {id:'palm-01',s:2,a:'eunice-naa-palm',t:'Untitled I',y:2026,m:'Acrylic on canvas',k:'Acrylic',d:'72 × 44 in',w:112,h:183,p:'GH₵ 21,500',img:'img/art/palm-01-untitled-i.jpg',alt:'Yellow flowers, butterflies, eyes, candles, shells and mushrooms painted on a black ground',desc:'A collection of images, objects and forms brought together in a dreamlike arrangement, where contrasting colours and unexpected elements coexist.'},
+ {id:'tetteh-02',s:2,a:'theodora-norkai-tetteh',t:'Under the Moon',y:2026,m:'Paper mâché and acrylic on canvas',k:'Paper mâché and acrylic',d:'76 × 91 cm',w:76,h:91,p:'GH₵ 8,500',img:'img/art/tetteh-02-under-the-moon.jpg',alt:'A textured paper mâché moon in a starry night sky, framed by green leaves and grey cloud',desc:'A night sky with a moon. The moon is made in paper mâché; the sky is painted in acrylic.'},
+ {id:'blankson-01',s:3,a:'mary-amma-blankson',t:'Young Fern',y:2026,m:'Water-mixable oil on canvas',k:'Oil',d:'50 × 40 cm',w:40,h:50,p:'GH₵ 6,500',img:'img/art/blankson-01-young-fern.jpg',alt:'A young dancer in a pale leotard, hands on hips, beside her reflection against a yellow wall patterned with fern motifs',desc:''},
+ {id:'tetteh-01',s:3,a:'theodora-norkai-tetteh',t:'In Between',y:2026,m:'Paper mâché and acrylic on canvas',k:'Paper mâché and acrylic',d:'50 × 70 cm',w:50,h:70,p:'GH₵ 6,500',img:'img/art/tetteh-01-in-between.jpg',alt:'A woman seen from behind, her figure raised in paper mâché, facing a mirror in which her reflection is blurred',desc:'A woman looks into a mirror, but her reflection is blurry. The woman is made in paper mâché; the rest is painted in acrylic.'},
+ {id:'palm-03',s:4,a:'eunice-naa-palm',t:'The Arrangement',y:2026,m:'Mixed media on canvas',k:'Mixed media',d:'72 × 48 in',w:122,h:183,p:'GH₵ 23,000',img:'img/art/palm-03-the-arrangement.jpg',alt:'Collage and paint on deep blue: flowers, candles, bottles, butterflies, fruit and an arched window',desc:'A playful mix of flowers, fruits, butterflies and everyday objects, all coming together in a colourful collage full of little surprises.'}
 ];
 const STAGES=[
- ['The Beginning','The worlds we carry within us','We begin with the worlds we carry within us: shaped by memory, identity, experience and imagination. Some are worlds we inherit, some we create for ourselves, and some we are still trying to understand.','What worlds have you carried into this room today?'],
- ['The Longing','Desire, yearning and imagination','From there, we move into the desires, questions and imaginings that push us to create worlds beyond what we know: wanting to be somewhere else, to experience a certain atmosphere, or to hold onto a feeling.','What do you long for, and where does that longing take you?'],
- ['Worlds Apart','Different identities, realities and expressions','Here we come into contact with the different perspectives, materials and expressions that make each artist’s practice distinct: paint and paper mâché, collage and oil, feeling, identity and possibility side by side.','Which world feels most unlike your own, and what draws you to it?'],
- ['Beneath the Surface','Deeper meanings, vulnerability and reflection','We are encouraged to look a little closer, sit with the works and consider what might exist beyond our first impressions: the textures, layers and quiet details that reveal themselves slowly.','Look again at a work you passed quickly. What do you notice now?'],
- ['A World of Our Own','Acceptance, connection and possibility','Finally, a space for reflection, connection and perhaps a recognition of something familiar within the worlds presented. Having met these different worlds, the journey returns to you.','What does a world of your own look like?']
+ {t:'The Beginning',sub:'The worlds we carry within us',body:'We begin with the worlds we carry within us, shaped by memory, family and the things around us. Some are worlds we inherit, some we create for ourselves, and some we are still trying to understand.',link:'Two small dancers mid-performance, and a small constellation of familiar things: a key, a candle, a butterfly. The first worlds we know are made of the people and objects around us.',q:'What worlds have you carried into this room today?'},
+ {t:'The Longing',sub:'Desire, yearning and imagination',body:'From there, we move into the desires, questions and imaginings that push us to create worlds beyond what we know: wanting to be somewhere else, to feel a certain atmosphere, or to hold onto a feeling.',link:'Okunko is a woman imagined from the one the artist sees herself becoming. Beside her, a painting gathered from the things that catch the eye and stay. Longing looks forward and holds on at the same time.',q:'What do you long for, and where does that longing take you?'},
+ {t:'Worlds Apart',sub:'Different identities, realities and expressions',body:'Here we meet the different perspectives, materials and expressions that make each artist’s practice distinct, placed side by side so their differences can speak to each other.',link:'Yellow blooms, eyes and candles on black; a paper mâché moon above dark leaves. Two night worlds, made in completely different ways.',q:'Which world feels most unlike your own, and what draws you to it?'},
+ {t:'Beneath the Surface',sub:'Deeper meanings, vulnerability and reflection',body:'We are encouraged to look a little closer, sit with the works and consider what might exist beyond our first impressions: the textures, layers and quiet details that reveal themselves slowly.',link:'Two mirrors. A young dancer meets her reflection with certainty. A woman faces hers and finds it blurred. Between them sits a question about how we see ourselves as we grow.',q:'Look again at a work you passed quickly. What do you notice now?'},
+ {t:'A World of Our Own',sub:'Acceptance, connection and possibility',body:'Finally, a space for reflection, connection and perhaps a recognition of something familiar within the worlds presented. Having met these different worlds, the journey returns to you.',link:'Flowers, candles, fruit, butterflies and an open window, gathered on one surface. Different things living together without needing to become the same.',q:'What does a world of your own look like?'}
 ];
+const HANG=['palm-04','blankson-02','tetteh-02','palm-01','tetteh-01','blankson-01','palm-02'];
+
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const byA=s=>ARTISTS.find(a=>a.slug===s);
+const W=id=>WORKS.find(w=>w.id===id);
 const $=id=>document.getElementById(id);
+const alt=w=>`${w.t} by ${byA(w.a).name}. ${w.alt}`;
 
-const artistCard=a=>`<a class="acard" href="#artist-${a.slug}"><div class="ph"><img src="${esc(a.photo)}" alt="Portrait of ${esc(a.name)}" loading="lazy"></div><h3>${esc(a.name)}</h3><p>${esc(a.short)}</p><span class="tag">${esc(a.theme)}</span></a>`;
-const workCard=w=>{const a=byA(w.a);return `<a class="work" href="#work-${w.id}"><div class="frame">${w.img?`<img src="${esc(w.img)}" alt="${esc(w.t)} by ${esc(a.name)}" loading="lazy">`:`<div class="soon">Photograph coming soon</div>`}</div><h3>${esc(w.t)}</h3><div class="meta">${esc(a.name)}, ${w.y}<br>${esc(w.m)}, ${esc(w.d)}</div><div class="price">${esc(w.p)}</div></a>`};
+$('hang').innerHTML=HANG.map(W).map(w=>`<a href="#work-${w.id}" style="flex-grow:${w.w};aspect-ratio:${w.w}/${w.h}" aria-label="${esc(w.t)} by ${esc(byA(w.a).name)}"><img src="${esc(w.img)}" alt="${esc(alt(w))}"></a>`).join('');
 
+const artistCard=a=>`<a class="acard" href="#artist-${a.slug}"><div class="ph"><img src="${esc(a.photo)}" alt="Portrait of ${esc(a.name)}" loading="lazy"></div><h3>${esc(a.name)}</h3><p class="th">${esc(a.theme)}</p><p>${esc(a.short)}</p></a>`;
 $('homeArtists').innerHTML=ARTISTS.map(artistCard).join('');
 $('allArtists').innerHTML=ARTISTS.map(artistCard).join('');
-$('homeWorks').innerHTML=WORKS.filter(w=>w.img).slice(0,4).map(workCard).join('');
-$('stages').innerHTML=STAGES.map((s,i)=>`<article class="stage" id="journey-${i+1}"><div><h3>${esc(s[0])}</h3><p class="sub">${esc(s[1])}</p></div><div><p class="lead">${esc(s[2])}</p><div class="prompt"><span>Reflect</span>${esc(s[3])}</div></div></article>`).join('');
 
-// filters
+$('strip').innerHTML=STAGES.map((s,i)=>{const w=WORKS.find(x=>x.s===i);return `<a href="#journey-${i+1}"><div class="t"><img src="${esc(w.img)}" alt="" loading="lazy"></div><b>${esc(s.t)}</b><span>${esc(s.sub)}</span></a>`}).join('');
+
+const workCard=w=>{const a=byA(w.a);return `<a class="work" href="#work-${w.id}"><div class="frame"><img src="${esc(w.img)}" alt="${esc(alt(w))}" loading="lazy"></div><h3>${esc(w.t)}</h3><div class="meta">${esc(a.name)}, ${w.y}<br>${esc(w.m)}, ${esc(w.d)}</div><div class="price">${esc(w.p)}</div></a>`};
+
+$('stages').innerHTML=STAGES.map((s,i)=>{const ws=WORKS.filter(w=>w.s===i);return `<article class="stage" id="journey-${i+1}"><div><p class="n">Stage ${i+1} of 5</p><h3>${esc(s.t)}</h3><p class="sub">${esc(s.sub)}</p><p>${esc(s.body)}</p><div class="prompt"><span>Reflect</span>${esc(s.q)}</div></div>
+ <figure style="margin:0"><div class="pair">${ws.map(w=>`<a href="#work-${w.id}" style="flex-grow:${w.w}" aria-label="${esc(w.t)}"><img src="${esc(w.img)}" alt="${esc(alt(w))}" loading="lazy"></a>`).join('')}</div>
+ <figcaption class="cap">${ws.map(w=>`<a href="#work-${w.id}">${esc(w.t)}</a>, ${esc(byA(w.a).name)}`).join(' · ')}</figcaption><p style="margin-top:14px">${esc(s.link)}</p></figure></article>`}).join('');
+
 const fa=$('fa'),fm=$('fm'),q=$('q');
 fa.innerHTML='<option value="">All artists</option>'+ARTISTS.map(a=>`<option value="${a.slug}">${esc(a.name)}</option>`).join('');
 fm.innerHTML='<option value="">All mediums</option>'+[...new Set(WORKS.map(w=>w.k))].sort().map(k=>`<option>${esc(k)}</option>`).join('');
 const renderWorks=()=>{const t=q.value.trim().toLowerCase();const list=WORKS.filter(w=>(!fa.value||w.a===fa.value)&&(!fm.value||w.k===fm.value)&&(!t||w.t.toLowerCase().includes(t)));
- $('allWorks').innerHTML=list.length?list.map(workCard).join(''):'<p class="empty">No works match. Try clearing the search or filters.</p>';
- $('count').textContent=list.length+(list.length===1?' work':' works');};
+ $('count').textContent=list.length+(list.length===1?' work':' works');
+ $('allWorks').innerHTML=list.length?STAGES.map((s,i)=>{const g=list.filter(w=>w.s===i);return g.length?`<section class="group"><header><h2>${esc(s.t)}</h2><a href="#journey-${i+1}">Stage ${i+1}: ${esc(s.sub)}</a></header><div class="works">${g.map(workCard).join('')}</div></section>`:''}).join(''):'<p class="empty">No works match. Try clearing the search or filters.</p>';};
 [fa,fm].forEach(e=>e.addEventListener('change',renderWorks));q.addEventListener('input',renderWorks);renderWorks();
 
 const renderProfile=a=>{const ws=WORKS.filter(w=>w.a===a.slug);
@@ -535,33 +602,38 @@ const renderProfile=a=>{const ws=WORKS.filter(w=>w.a===a.slug);
  ${a.bio.map(p=>`<p>${esc(p)}</p>`).join('')}
  <h2>Practice and mediums</h2><p>${esc(a.practice)}</p>
  <h2>Artist statement</h2>${a.statement.map(p=>`<p>${esc(p)}</p>`).join('')}
- ${a.ig?`<a class="ig" href="https://www.instagram.com/${esc(a.ig)}/">Follow on Instagram @${esc(a.ig)}</a>`:''}
- </div></div><h2 style="margin-top:64px">Works in A-WOOO</h2><div class="works">${ws.map(workCard).join('')}</div>`;};
+ <p><a href="https://www.instagram.com/${esc(a.ig)}/">Follow ${esc(a.name.split(' ')[0])} on Instagram: @${esc(a.ig)}</a></p>
+ </div></div><h2 style="margin:64px 0 24px">Works in A-WOOO</h2><div class="works">${ws.map(workCard).join('')}</div>`;};
 
-const renderWork=w=>{const a=byA(w.a);const subj=encodeURIComponent(`A-WOOO purchase enquiry: ${w.t} by ${a.name}`);
- $('work').innerHTML=`<a class="back" href="#artworks">← All artworks</a><div class="wd"><div>${w.img?`<button class="frame" id="zoom" aria-label="Enlarge ${esc(w.t)}"><img src="${esc(w.img)}" alt="${esc(w.t)} by ${esc(a.name)}"></button><p class="muted" style="font-size:14px;margin-top:8px">Select the image to enlarge it.</p>`:`<div class="frame" style="cursor:default;aspect-ratio:4/5"><div class="soon" style="font:400 16px Poppins,sans-serif;color:var(--soft)">Photograph coming soon</div></div>`}</div>
+const renderWork=w=>{const a=byA(w.a);const i=WORKS.indexOf(w);const prev=WORKS[i-1],next=WORKS[i+1];const s=STAGES[w.s];
+ const subj=encodeURIComponent(`A-WOOO purchase enquiry: ${w.t} by ${a.name}`);
+ $('work').innerHTML=`<a class="back" href="#artworks">← All artworks</a><div class="wd"><div><button class="frame" id="zoom" aria-label="Enlarge ${esc(w.t)}"><img src="${esc(w.img)}" alt="${esc(alt(w))}"></button><p class="muted" style="font-size:15px;margin-top:10px">Select the image to enlarge it.</p></div>
  <div><h1>${esc(w.t)}</h1><p class="lead" style="margin-top:10px"><a href="#artist-${a.slug}">${esc(a.name)}</a></p>
  ${w.desc?`<p>${esc(w.desc)}</p>`:''}
- <dl><dt>Year</dt><dd>${w.y}</dd><dt>Medium</dt><dd>${esc(w.m)}</dd><dt>Dimensions</dt><dd>${esc(w.d)}</dd></dl>
- <p><span class="price">${esc(w.p)}</span><span class="avail">Available</span></p>
+ <dl><dt>Year</dt><dd>${w.y}</dd><dt>Medium</dt><dd>${esc(w.m)}</dd><dt>Dimensions</dt><dd>${esc(w.d)}</dd><dt>In the journey</dt><dd><a href="#journey-${w.s+1}">Stage ${w.s+1}: ${esc(s.t)}</a></dd></dl>
+ <p><span class="price">${esc(w.p)}</span><span class="muted">For sale</span></p>
  <a class="btn fill" href="mailto:${EMAIL}?subject=${subj}">Enquire about this work</a>
- <p class="mail">Or email ${EMAIL} with the title of the work.</p></div></div>`;
- const z=$('zoom');if(z)z.onclick=()=>openLb(w.img,w.t);};
+ <p class="mail">This opens your email app. You can also write to ${EMAIL} and mention the title.</p></div></div>
+ <nav class="next" aria-label="Journey order">${prev?`<a href="#work-${prev.id}"><span>← Previous in the journey</span><b>${esc(prev.t)}</b></a>`:'<span></span>'}${next?`<a href="#work-${next.id}"><span>Next in the journey →</span><b>${esc(next.t)}</b></a>`:`<a href="#journey-5"><span>End of the journey →</span><b>Reflect</b></a>`}</nav>`;
+ $('zoom').onclick=()=>openLb(w.img,alt(w));};
 
-const lb=$('lb');const openLb=(src,alt)=>{$('lbImg').src=src;$('lbImg').alt=alt;lb.hidden=false;$('lbClose').focus();};
-const closeLb=()=>{lb.hidden=true;};lb.onclick=closeLb;document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLb();});
+const lb=$('lb');let lastFocus=null;
+const openLb=(src,a)=>{lastFocus=document.activeElement;$('lbImg').src=src;$('lbImg').alt=a;lb.hidden=false;$('lbClose').focus();};
+const closeLb=()=>{if(lb.hidden)return;lb.hidden=true;if(lastFocus)lastFocus.focus();};
+lb.onclick=closeLb;document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLb();});
 
 const menuBtn=$('menuBtn'),nav=$('nav');
 menuBtn.onclick=()=>{const o=nav.classList.toggle('open');menuBtn.setAttribute('aria-expanded',o);};
 
-const route=()=>{const h=(location.hash||'#home').slice(1);let view=h,navKey=h,anchor=null;
- if(h.startsWith('artist-')){const a=byA(h.slice(7));if(a){renderProfile(a);view='artist';navKey='artists';document.title=a.name+' | A-WOOO';}else view='artists';}
- else if(h.startsWith('work-')){const w=WORKS.find(x=>x.id===h.slice(5));if(w){renderWork(w);view='work';navKey='artworks';document.title=w.t+' | A-WOOO';}else view='artworks';}
- else if(h.startsWith('journey-')){view='journey';navKey='journey';anchor=h;}
- if(!document.querySelector(`[data-view="${view}"]`)){view='home';navKey='home';}
- if(view==='home'||view==='about'||view==='journey'||view==='artists'||view==='artworks'||view==='contact')document.title='A-WOOO Exhibition';
+const route=()=>{const h=(location.hash||'#home').slice(1);let view=h,key=h,anchor=null,title='A-WOOO Exhibition';
+ if(h==='main'){return;}
+ if(h.startsWith('artist-')){const a=byA(h.slice(7));if(a){renderProfile(a);view='artist';key='artists';title=a.name+' | A-WOOO';}else view=key='artists';}
+ else if(h.startsWith('work-')){const w=W(h.slice(5));if(w){renderWork(w);view='work';key='artworks';title=w.t+' | A-WOOO';}else view=key='artworks';}
+ else if(h.startsWith('journey-')){view=key='journey';anchor=h;}
+ if(!document.querySelector(`[data-view="${view}"]`)){view=key='home';}
+ document.title=title;
  document.querySelectorAll('[data-view]').forEach(v=>v.classList.toggle('on',v.dataset.view===view));
- document.querySelectorAll('[data-nav]').forEach(l=>{if(l.dataset.nav===navKey)l.setAttribute('aria-current','page');else l.removeAttribute('aria-current');});
+ document.querySelectorAll('[data-nav]').forEach(l=>{if(l.dataset.nav===key)l.setAttribute('aria-current','page');else l.removeAttribute('aria-current');});
  nav.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');closeLb();
  if(anchor){const el=$(anchor);if(el)setTimeout(()=>el.scrollIntoView(),0);}else window.scrollTo(0,0);};
 window.addEventListener('hashchange',route);route();
