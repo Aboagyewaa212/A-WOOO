@@ -12,4 +12,4 @@ Presented by Origins Gallery × Accra Art District. Opened 29 November 2026, Acc
 
 Artworks are ordered by the five-stage exhibition journey (the `s` field on each work).
 
-It is a static site with no build step: open `index.html` or host the folder on GitHub Pages, Netlify or Vercel.
+It is a static site with no build step: open `index.html` or host the folder anywhere static. Live at https://a-wooo.netlify.app (Netlify publishes every push to main).
